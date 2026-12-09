@@ -34,6 +34,7 @@ One audit per week, every Wednesday, in `audits/` as `YYYY-MM-DD-slug.md`. Each 
 
 | Date | Claim | Verdict |
 | ---- | ----- | ------- |
+| 2026-12-09 | MiniMax: M4 is an "open-weight" model with no weights to download | Overstated |
 | 2026-12-02 | Amazon: Ergo is "the most capable open-weight model on day one" | Overstated |
 | 2026-11-25 | Alibaba: Qwen4-Max "achieves top rankings across leading benchmarks" | Overstated |
 | 2026-11-18 | Isomorphic Labs: "positive preclinical results" and a $5B Series C with no drug in humans yet | Overstated |
