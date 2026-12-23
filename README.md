@@ -34,6 +34,7 @@ One audit per week, every Wednesday, in `audits/` as `YYYY-MM-DD-slug.md`. Each 
 
 | Date | Claim | Verdict |
 | ---- | ----- | ------- |
+| 2026-12-23 | Noetra: models "outperformed Alibaba's Qwen3 across eight areas" | Overstated |
 | 2026-12-16 | OpenAI: GPT-6.3 Astra scores higher on Terminal-Bench 4.1 "at one-tenth of Fable's cost per task" | Mostly true |
 | 2026-12-09 | MiniMax: M4 is an "open-weight" model with no weights to download | Overstated |
 | 2026-12-02 | Amazon: Ergo is "the most capable open-weight model on day one" | Overstated |
